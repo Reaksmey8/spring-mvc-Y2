@@ -1,23 +1,32 @@
 package co.istad.springmvcy2.exception;
 
 import lombok.extern.slf4j.Slf4j;
+<<<<<<< HEAD
 import org.springframework.http.ProblemDetail;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
+=======
+import org.springframework.http.ResponseEntity;
+>>>>>>> 7dabc1135da61c55b61dc2a3eeb4e73c25d84817
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.server.ResponseStatusException;
 
 import java.time.LocalDateTime;
+<<<<<<< HEAD
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
+=======
+import java.util.HashMap;
+>>>>>>> 7dabc1135da61c55b61dc2a3eeb4e73c25d84817
 import java.util.Map;
 
 @RestControllerAdvice
 @Slf4j
 public class GlobalExceptionHandler {
 
+<<<<<<< HEAD
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ProblemDetail handleValidationException(MethodArgumentNotValidException e){
 
@@ -39,6 +48,8 @@ public class GlobalExceptionHandler {
         return pd;
     }
 
+=======
+>>>>>>> 7dabc1135da61c55b61dc2a3eeb4e73c25d84817
     @ExceptionHandler(ResponseStatusException.class)
     public ResponseEntity<?> handleResponseStatusException(ResponseStatusException e){
         log.error("Response status exception occurred");

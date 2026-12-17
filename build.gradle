@@ -20,9 +20,12 @@ repositories {
 
 dependencies {
 
+<<<<<<< HEAD
     // validation
     implementation 'org.springframework.boot:spring-boot-starter-validation'
 
+=======
+>>>>>>> 7dabc1135da61c55b61dc2a3eeb4e73c25d84817
     // scalar
     implementation 'org.springdoc:springdoc-openapi-starter-webmvc-scalar:3.2.1'
 
